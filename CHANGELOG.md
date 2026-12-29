@@ -3,9 +3,9 @@
 All notable changes are listed here. Versions follow semantic versioning; [PUBLIC_API.md](PUBLIC_API.md) section 2
 defines what each kind of release may change.
 
-## Unreleased
+## 1.42.3 - 2026-12-30
 
-Documentation and examples only; the package is unchanged.
+Documentation, examples and package metadata only. Training and inference are unchanged.
 
 * Example weights for crypto 4 h bars, as a separate release with their own license.
 * A reproducible benchmark against EWMA, GARCH, HAR and a fixed distribution (`benchmarks/crypto_4h`).

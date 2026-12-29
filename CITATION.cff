@@ -4,8 +4,8 @@ title: "LATVORA: a trainable probabilistic forecaster of market returns"
 type: software
 authors:
   - alias: 0xaci
-version: 1.42.2
-date-released: 2026-12-20
+version: 1.42.3
+date-released: 2026-12-30
 license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0/"
 repository-code: "https://github.com/0xaci/LATVORA-1"
 keywords:

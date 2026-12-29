@@ -62,7 +62,7 @@ lists the main switches.
 Python 3.12 is required. Install PyTorch for your device first, then the package:
 
 ```bash
-pip install "latvora[cpu] @ git+https://github.com/0xaci/LATVORA-1@v1.42.2#subdirectory=rmf"
+pip install "latvora[cpu] @ git+https://github.com/0xaci/LATVORA-1@v1.42.3#subdirectory=rmf"
 ```
 
 The distribution is named `latvora`, and the import name is `rmf`. The extras `cpu`, `cuda` and `rocm` all require

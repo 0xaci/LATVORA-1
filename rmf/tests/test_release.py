@@ -41,8 +41,8 @@ def _spec(req: str) -> tuple[str, str, str]:
 def test_the_version_has_one_source_read_statically_by_the_build():
     tree = ast.parse((PKG / "_version.py").read_text(encoding="utf-8"))
     assigned = [n.value.value for n in tree.body if isinstance(n, ast.Assign)]
-    assert assigned == [rmf.__version__] == ["1.42.2"]
-    assert V.SEMVER.match(rmf.__version__) and V.version_info() == (1, 42, 2) and V.release_tag() == "latvora-v1.42.2"
+    assert assigned == [rmf.__version__] == ["1.42.3"]
+    assert V.SEMVER.match(rmf.__version__) and V.version_info() == (1, 42, 3) and V.release_tag() == "latvora-v1.42.3"
     assert "version" not in PP["project"] and PP["project"]["dynamic"] == ["version"]
     assert PP["tool"]["setuptools"]["dynamic"]["version"] == {"attr": "rmf._version.__version__"}
     for bad in ("1.0", "01.0.0", "1.0.0rc1", "v1.0.0"):
